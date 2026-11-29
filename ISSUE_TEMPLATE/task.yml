@@ -1,0 +1,60 @@
+name: General Task
+description: Create a development task or technical assignment.
+title: "[TASK] "
+labels: ["task"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Task Title
+      description: Provide a short, descriptive task title.
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Task Description
+      description: Explain what needs to be done and why.
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: objectives
+    attributes:
+      label: Objectives
+      description: List the outcomes this task should achieve.
+      render: markdown
+    validations:
+      required: false
+  - type: textarea
+    id: requirements
+    attributes:
+      label: Requirements
+      description: List technical or functional requirements.
+      render: markdown
+    validations:
+      required: false
+  - type: textarea
+    id: resources
+    attributes:
+      label: Relevant Resources
+      description: Add links or references that will help complete the task.
+      render: markdown
+    validations:
+      required: false
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: Describe how completion will be verified.
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional Notes
+      description: Add any other useful information.
+      render: markdown
+    validations:
+      required: false
